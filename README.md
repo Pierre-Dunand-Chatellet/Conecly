@@ -1,5 +1,7 @@
 # Conecly
 
+![Aperçu du projet](apercu.jpg)
+
 Exercice d'apprentissage : un menu déroulant et une page de connexion / inscription,
 en HTML et CSS. Fait en 2024, gardé tel quel — c'est une étape, pas une vitrine.
 
