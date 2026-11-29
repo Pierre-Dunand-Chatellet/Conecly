@@ -11,7 +11,7 @@ body {
   }
   
   .login-container {
-    background-color: #ffffff; /* Couleur turquoise */
+    background-color: #ffffff;
     border-radius: 6px;
     padding: 20px;
     text-align: center;
@@ -32,7 +32,7 @@ body {
     margin-bottom: 15px;
     border-radius: 4px;
     border: none;
-    background-color: #ffffff; /* Couleur de fond blanche */
+    background-color: #ffffff;
   }
   
   .login-form input[type="submit"] {
@@ -40,14 +40,14 @@ body {
     padding: 10px;
     border-radius: 4px;
     border: none;
-    background-color:  #714aa5; /* Couleur turquoise */
+    background-color:  #714aa5;
     color: #FFFFFF;
     font-weight: bold;
     cursor: pointer;
   }
   
   .login-form input[type="submit"]:hover {
-    background-color:  #4f3472; /* Couleur turquoise lÃ©gÃ¨rement plus foncÃ©e au survol */
+    background-color:  #4f3472;
   }
   
   .signup-link {
