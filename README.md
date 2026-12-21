@@ -5,7 +5,7 @@
 Exercice d'apprentissage : un menu déroulant et une page de connexion / inscription,
 en HTML et CSS. Fait en 2024, gardé tel quel — c'est une étape, pas une vitrine.
 
-En ligne : https://dunandchatellet.fr/conecly/Conecly.html
+Plus en ligne : pour le voir, télécharger le dépôt et ouvrir `Conecly.html` dans un navigateur.
 
 ## Contenu
 
